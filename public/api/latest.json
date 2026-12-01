@@ -4,82 +4,82 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "BUY",
-      "rawDecision": "Al"
+      "decision": "SELL",
+      "rawDecision": "Sat"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "6"
+    "speedometer": "15"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "BUY",
-      "rawDecision": "Al"
+      "decision": "SELL",
+      "rawDecision": "Sat"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "23"
+    "speedometer": "26"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "NIGHT",
-        "performance": "83.53%"
-      },
-      {
         "symbol": "JST",
-        "performance": "43.16%"
+        "performance": "51.89%"
       },
       {
-        "symbol": "U",
-        "performance": "28.55%"
+        "symbol": "NIGHT",
+        "performance": "40.96%"
       },
       {
         "symbol": "LEO",
-        "performance": "28.27%"
+        "performance": "32.36%"
+      },
+      {
+        "symbol": "U",
+        "performance": "28.65%"
       },
       {
         "symbol": "VVV",
-        "performance": "25.59%"
-      },
-      {
-        "symbol": "TRX",
-        "performance": "18.25%"
-      },
-      {
-        "symbol": "XAUt",
-        "performance": "15.83%"
-      },
-      {
-        "symbol": "PAXG",
-        "performance": "15.66%"
+        "performance": "22.48%"
       },
       {
         "symbol": "PEPE",
-        "performance": "10.23%"
+        "performance": "17.75%"
       },
       {
-        "symbol": "XMR",
-        "performance": "7.92%"
+        "symbol": "XAUt",
+        "performance": "16.44%"
+      },
+      {
+        "symbol": "PAXG",
+        "performance": "16.22%"
+      },
+      {
+        "symbol": "TRX",
+        "performance": "15.48%"
+      },
+      {
+        "symbol": "HYPE",
+        "performance": "8.11%"
       }
     ]
   },
-  "marketpulseCrypto": "4",
-  "lastUpdated": "2026-11-28T07:08:56.703Z"
+  "marketpulseCrypto": "unknown",
+  "lastUpdated": "2026-12-01T06:43:20.493Z"
 }
