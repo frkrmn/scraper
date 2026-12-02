@@ -15,7 +15,7 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "15"
+    "speedometer": "16"
   },
   "eth": {
     "name": "ETH",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "26"
+    "speedometer": "29"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "51.89%"
+        "performance": "45.67%"
       },
       {
         "symbol": "NIGHT",
-        "performance": "40.96%"
+        "performance": "34.29%"
       },
       {
         "symbol": "LEO",
-        "performance": "32.36%"
+        "performance": "33.20%"
       },
       {
         "symbol": "U",
-        "performance": "28.65%"
-      },
-      {
-        "symbol": "VVV",
-        "performance": "22.48%"
-      },
-      {
-        "symbol": "PEPE",
-        "performance": "17.75%"
+        "performance": "29.62%"
       },
       {
         "symbol": "XAUt",
-        "performance": "16.44%"
+        "performance": "16.62%"
       },
       {
         "symbol": "PAXG",
-        "performance": "16.22%"
+        "performance": "16.44%"
+      },
+      {
+        "symbol": "VVV",
+        "performance": "16.37%"
       },
       {
         "symbol": "TRX",
-        "performance": "15.48%"
+        "performance": "16.14%"
       },
       {
-        "symbol": "HYPE",
-        "performance": "8.11%"
+        "symbol": "PEPE",
+        "performance": "9.21%"
+      },
+      {
+        "symbol": "BGB",
+        "performance": "5.21%"
       }
     ]
   },
-  "marketpulseCrypto": "4",
-  "lastUpdated": "2026-12-01T06:43:20.493Z"
+  "marketpulseCrypto": "5",
+  "lastUpdated": "2026-12-02T07:10:39.991Z"
 }
