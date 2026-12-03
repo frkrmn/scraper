@@ -15,7 +15,7 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "16"
+    "speedometer": "17"
   },
   "eth": {
     "name": "ETH",
@@ -26,8 +26,8 @@
       "rawDecision": "Sat"
     },
     "mid": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "BUY",
+      "rawDecision": "Al"
     },
     "long": {
       "decision": "BUY",
@@ -40,46 +40,46 @@
     "data": [
       {
         "symbol": "JST",
-        "performance": "45.67%"
+        "performance": "43.86%"
       },
       {
         "symbol": "NIGHT",
-        "performance": "34.29%"
+        "performance": "38.74%"
       },
       {
         "symbol": "LEO",
-        "performance": "33.20%"
+        "performance": "37.20%"
       },
       {
         "symbol": "U",
-        "performance": "29.62%"
+        "performance": "33.74%"
       },
       {
         "symbol": "XAUt",
-        "performance": "16.62%"
+        "performance": "22.32%"
       },
       {
         "symbol": "PAXG",
-        "performance": "16.44%"
-      },
-      {
-        "symbol": "VVV",
-        "performance": "16.37%"
+        "performance": "22.19%"
       },
       {
         "symbol": "TRX",
-        "performance": "16.14%"
+        "performance": "19.99%"
       },
       {
         "symbol": "PEPE",
-        "performance": "9.21%"
+        "performance": "10.18%"
       },
       {
         "symbol": "BGB",
-        "performance": "5.21%"
+        "performance": "8.13%"
+      },
+      {
+        "symbol": "VVV",
+        "performance": "8.00%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-02T07:10:39.991Z"
+  "lastUpdated": "2026-12-03T06:51:12.304Z"
 }
