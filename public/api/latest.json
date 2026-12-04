@@ -4,12 +4,12 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "SELL",
-      "rawDecision": "Sat"
+      "decision": "BUY",
+      "rawDecision": "Al"
     },
     "mid": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_BUY",
+      "rawDecision": "Güçlü Al"
     },
     "long": {
       "decision": "BUY",
@@ -22,64 +22,64 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "SELL",
-      "rawDecision": "Sat"
-    },
-    "mid": {
       "decision": "BUY",
       "rawDecision": "Al"
+    },
+    "mid": {
+      "decision": "STRONG_BUY",
+      "rawDecision": "Güçlü Al"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "29"
+    "speedometer": "26"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "43.86%"
-      },
-      {
-        "symbol": "NIGHT",
-        "performance": "38.74%"
+        "performance": "47.79%"
       },
       {
         "symbol": "LEO",
-        "performance": "37.20%"
+        "performance": "41.33%"
       },
       {
         "symbol": "U",
-        "performance": "33.74%"
+        "performance": "38.77%"
+      },
+      {
+        "symbol": "NIGHT",
+        "performance": "34.74%"
       },
       {
         "symbol": "XAUt",
-        "performance": "22.32%"
+        "performance": "26.52%"
       },
       {
         "symbol": "PAXG",
-        "performance": "22.19%"
+        "performance": "26.41%"
       },
       {
         "symbol": "TRX",
-        "performance": "19.99%"
+        "performance": "22.32%"
       },
       {
-        "symbol": "PEPE",
-        "performance": "10.18%"
-      },
-      {
-        "symbol": "BGB",
-        "performance": "8.13%"
+        "symbol": "ALGO",
+        "performance": "16.59%"
       },
       {
         "symbol": "VVV",
-        "performance": "8.00%"
+        "performance": "16.40%"
+      },
+      {
+        "symbol": "PEPE",
+        "performance": "13.69%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-03T06:51:12.304Z"
+  "lastUpdated": "2026-12-04T06:48:12.057Z"
 }
