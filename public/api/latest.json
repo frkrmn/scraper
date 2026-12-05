@@ -8,14 +8,14 @@
       "rawDecision": "Al"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "17"
+    "speedometer": "22"
   },
   "eth": {
     "name": "ETH",
@@ -26,60 +26,60 @@
       "rawDecision": "Al"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "26"
+    "speedometer": "31"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "JST",
-        "performance": "47.79%"
+        "symbol": "U",
+        "performance": "47.66%"
       },
       {
         "symbol": "LEO",
-        "performance": "41.33%"
+        "performance": "43.31%"
       },
       {
-        "symbol": "U",
-        "performance": "38.77%"
+        "symbol": "JST",
+        "performance": "43.10%"
       },
       {
         "symbol": "NIGHT",
-        "performance": "34.74%"
-      },
-      {
-        "symbol": "XAUt",
-        "performance": "26.52%"
+        "performance": "42.11%"
       },
       {
         "symbol": "PAXG",
-        "performance": "26.41%"
+        "performance": "37.63%"
       },
       {
-        "symbol": "TRX",
-        "performance": "22.32%"
+        "symbol": "XAUt",
+        "performance": "37.63%"
       },
       {
         "symbol": "ALGO",
-        "performance": "16.59%"
+        "performance": "33.43%"
       },
       {
         "symbol": "VVV",
-        "performance": "16.40%"
+        "performance": "30.79%"
+      },
+      {
+        "symbol": "TRX",
+        "performance": "25.12%"
       },
       {
         "symbol": "PEPE",
-        "performance": "13.69%"
+        "performance": "13.36%"
       }
     ]
   },
-  "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-04T06:48:12.057Z"
+  "marketpulseCrypto": "3",
+  "lastUpdated": "2026-12-05T07:15:20.648Z"
 }
