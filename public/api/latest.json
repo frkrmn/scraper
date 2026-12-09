@@ -4,24 +4,6 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "STRONG_SELL",
-      "rawDecision": "Güçlü Sat"
-    },
-    "mid": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
-    },
-    "long": {
-      "decision": "BUY",
-      "rawDecision": "buy"
-    },
-    "speedometer": "27"
-  },
-  "eth": {
-    "name": "ETH",
-    "today": "0",
-    "maxPain": "0",
-    "short": {
       "decision": "UNKNOWN",
       "rawDecision": "İşlem yok"
     },
@@ -35,51 +17,69 @@
     },
     "speedometer": "26"
   },
+  "eth": {
+    "name": "ETH",
+    "today": "0",
+    "maxPain": "0",
+    "short": {
+      "decision": "SELL",
+      "rawDecision": "Sat"
+    },
+    "mid": {
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
+    },
+    "long": {
+      "decision": "BUY",
+      "rawDecision": "buy"
+    },
+    "speedometer": "28"
+  },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "VVV",
-        "performance": "49.60%"
-      },
-      {
         "symbol": "JST",
-        "performance": "45.96%"
+        "performance": "50.04%"
       },
       {
         "symbol": "LEO",
-        "performance": "42.39%"
+        "performance": "45.44%"
       },
       {
         "symbol": "U",
-        "performance": "42.37%"
+        "performance": "42.77%"
       },
       {
-        "symbol": "ALGO",
-        "performance": "39.17%"
+        "symbol": "VVV",
+        "performance": "40.55%"
       },
       {
         "symbol": "PEPE",
-        "performance": "34.75%"
+        "performance": "32.88%"
       },
       {
         "symbol": "XAUt",
-        "performance": "32.08%"
+        "performance": "32.05%"
       },
       {
         "symbol": "PAXG",
-        "performance": "32.01%"
+        "performance": "31.92%"
+      },
+      {
+        "symbol": "NIGHT",
+        "performance": "29.25%"
       },
       {
         "symbol": "TRX",
-        "performance": "22.53%"
+        "performance": "23.81%"
       },
       {
-        "symbol": "HYPE",
-        "performance": "12.56%"
+        "symbol": "ALGO",
+        "performance": "21.83%"
       }
     ]
   },
-  "marketpulseCrypto": "4",
-  "lastUpdated": "2026-12-08T07:50:00.436Z"
+  "marketpulseCrypto": "6",
+  "lastUpdated": "2026-12-09T06:53:16.474Z"
 }
