@@ -4,18 +4,18 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "BUY",
-      "rawDecision": "Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "22"
+    "speedometer": "28"
   },
   "eth": {
     "name": "ETH",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "24"
+    "speedometer": "21"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "LEO",
-        "performance": "47.85%"
-      },
-      {
         "symbol": "JST",
-        "performance": "47.59%"
+        "performance": "52.04%"
       },
       {
-        "symbol": "U",
-        "performance": "43.66%"
+        "symbol": "LEO",
+        "performance": "47.62%"
       },
       {
         "symbol": "VVV",
-        "performance": "38.19%"
+        "performance": "44.71%"
       },
       {
-        "symbol": "PEPE",
-        "performance": "31.43%"
+        "symbol": "U",
+        "performance": "43.07%"
       },
       {
         "symbol": "XAUt",
-        "performance": "31.40%"
+        "performance": "32.21%"
       },
       {
         "symbol": "PAXG",
-        "performance": "31.23%"
+        "performance": "32.14%"
+      },
+      {
+        "symbol": "PEPE",
+        "performance": "29.93%"
       },
       {
         "symbol": "ALGO",
-        "performance": "26.59%"
+        "performance": "25.02%"
       },
       {
         "symbol": "TRX",
-        "performance": "25.23%"
+        "performance": "24.99%"
       },
       {
         "symbol": "HYPE",
-        "performance": "14.44%"
+        "performance": "16.48%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-11T07:21:23.404Z"
+  "lastUpdated": "2026-12-12T06:59:02.078Z"
 }
