@@ -4,8 +4,8 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "SELL",
-      "rawDecision": "Sat"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "mid": {
       "decision": "STRONG_BUY",
@@ -15,15 +15,15 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "28"
+    "speedometer": "27"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "BUY",
-      "rawDecision": "Al"
+      "decision": "SELL",
+      "rawDecision": "Sat"
     },
     "mid": {
       "decision": "UNKNOWN",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "24"
+    "speedometer": "27"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "50.94%"
+        "performance": "57.43%"
       },
       {
         "symbol": "LEO",
-        "performance": "48.95%"
-      },
-      {
-        "symbol": "VVV",
-        "performance": "41.76%"
+        "performance": "47.64%"
       },
       {
         "symbol": "U",
-        "performance": "41.74%"
+        "performance": "42.12%"
       },
       {
-        "symbol": "XAUt",
-        "performance": "32.00%"
-      },
-      {
-        "symbol": "PAXG",
-        "performance": "31.77%"
+        "symbol": "VVV",
+        "performance": "37.64%"
       },
       {
         "symbol": "PEPE",
-        "performance": "30.13%"
+        "performance": "30.97%"
+      },
+      {
+        "symbol": "XAUt",
+        "performance": "30.66%"
+      },
+      {
+        "symbol": "PAXG",
+        "performance": "30.44%"
       },
       {
         "symbol": "TRX",
-        "performance": "24.29%"
+        "performance": "25.61%"
       },
       {
         "symbol": "ALGO",
-        "performance": "23.13%"
+        "performance": "23.65%"
       },
       {
         "symbol": "HYPE",
-        "performance": "16.56%"
+        "performance": "17.22%"
       }
     ]
   },
-  "marketpulseCrypto": "6",
-  "lastUpdated": "2026-12-13T11:05:17.241Z"
+  "marketpulseCrypto": "5",
+  "lastUpdated": "2026-12-14T06:42:39.117Z"
 }
