@@ -4,8 +4,8 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "BUY",
+      "rawDecision": "Al"
     },
     "mid": {
       "decision": "STRONG_BUY",
@@ -15,7 +15,7 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "27"
+    "speedometer": "23"
   },
   "eth": {
     "name": "ETH",
@@ -26,60 +26,60 @@
       "rawDecision": "Sat"
     },
     "mid": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_BUY",
+      "rawDecision": "Güçlü Al"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "27"
+    "speedometer": "22"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "57.43%"
+        "performance": "58.60%"
       },
       {
         "symbol": "LEO",
-        "performance": "47.64%"
+        "performance": "53.30%"
       },
       {
         "symbol": "U",
-        "performance": "42.12%"
+        "performance": "46.51%"
       },
       {
         "symbol": "VVV",
-        "performance": "37.64%"
-      },
-      {
-        "symbol": "PEPE",
-        "performance": "30.97%"
+        "performance": "38.39%"
       },
       {
         "symbol": "XAUt",
-        "performance": "30.66%"
+        "performance": "34.93%"
       },
       {
         "symbol": "PAXG",
-        "performance": "30.44%"
+        "performance": "34.79%"
+      },
+      {
+        "symbol": "PEPE",
+        "performance": "30.77%"
       },
       {
         "symbol": "TRX",
-        "performance": "25.61%"
+        "performance": "29.16%"
       },
       {
         "symbol": "ALGO",
-        "performance": "23.65%"
+        "performance": "26.50%"
       },
       {
-        "symbol": "HYPE",
-        "performance": "17.22%"
+        "symbol": "M",
+        "performance": "23.24%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-14T06:42:39.117Z"
+  "lastUpdated": "2026-12-15T06:52:37.524Z"
 }
