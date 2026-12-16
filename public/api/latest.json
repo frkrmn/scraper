@@ -15,15 +15,15 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "23"
+    "speedometer": "22"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "SELL",
-      "rawDecision": "Sat"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "mid": {
       "decision": "STRONG_BUY",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "22"
+    "speedometer": "18"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "58.60%"
-      },
-      {
-        "symbol": "LEO",
-        "performance": "53.30%"
-      },
-      {
-        "symbol": "U",
-        "performance": "46.51%"
+        "performance": "63.07%"
       },
       {
         "symbol": "VVV",
-        "performance": "38.39%"
+        "performance": "51.06%"
       },
       {
-        "symbol": "XAUt",
-        "performance": "34.93%"
+        "symbol": "LEO",
+        "performance": "50.95%"
       },
       {
-        "symbol": "PAXG",
-        "performance": "34.79%"
+        "symbol": "U",
+        "performance": "46.24%"
       },
       {
         "symbol": "PEPE",
-        "performance": "30.77%"
-      },
-      {
-        "symbol": "TRX",
-        "performance": "29.16%"
+        "performance": "35.00%"
       },
       {
         "symbol": "ALGO",
-        "performance": "26.50%"
+        "performance": "34.57%"
       },
       {
-        "symbol": "M",
-        "performance": "23.24%"
+        "symbol": "XAUt",
+        "performance": "34.38%"
+      },
+      {
+        "symbol": "PAXG",
+        "performance": "34.26%"
+      },
+      {
+        "symbol": "TRX",
+        "performance": "30.41%"
+      },
+      {
+        "symbol": "HYPE",
+        "performance": "25.26%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-15T06:52:37.524Z"
+  "lastUpdated": "2026-12-16T07:11:05.251Z"
 }
