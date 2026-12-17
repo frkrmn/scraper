@@ -4,12 +4,12 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "BUY",
-      "rawDecision": "Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
@@ -26,60 +26,60 @@
       "rawDecision": "İşlem yok"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "18"
+    "speedometer": "22"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "JST",
-        "performance": "63.07%"
+        "symbol": "VVV",
+        "performance": "64.74%"
       },
       {
-        "symbol": "VVV",
-        "performance": "51.06%"
+        "symbol": "JST",
+        "performance": "62.57%"
       },
       {
         "symbol": "LEO",
-        "performance": "50.95%"
+        "performance": "45.83%"
       },
       {
         "symbol": "U",
-        "performance": "46.24%"
+        "performance": "44.32%"
       },
       {
         "symbol": "PEPE",
-        "performance": "35.00%"
+        "performance": "42.97%"
       },
       {
         "symbol": "ALGO",
-        "performance": "34.57%"
+        "performance": "36.24%"
       },
       {
         "symbol": "XAUt",
-        "performance": "34.38%"
+        "performance": "32.67%"
       },
       {
         "symbol": "PAXG",
-        "performance": "34.26%"
-      },
-      {
-        "symbol": "TRX",
-        "performance": "30.41%"
+        "performance": "32.64%"
       },
       {
         "symbol": "HYPE",
-        "performance": "25.26%"
+        "performance": "29.46%"
+      },
+      {
+        "symbol": "TRX",
+        "performance": "28.71%"
       }
     ]
   },
   "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-16T07:11:05.251Z"
+  "lastUpdated": "2026-12-17T07:08:02.142Z"
 }
