@@ -4,8 +4,8 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_SELL",
+      "rawDecision": "Güçlü Sat"
     },
     "mid": {
       "decision": "UNKNOWN",
@@ -15,15 +15,15 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "22"
+    "speedometer": "27"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "SELL",
+      "rawDecision": "Sat"
     },
     "mid": {
       "decision": "UNKNOWN",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "22"
+    "speedometer": "26"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
-        "symbol": "VVV",
-        "performance": "64.74%"
-      },
-      {
         "symbol": "JST",
-        "performance": "62.57%"
+        "performance": "60.88%"
       },
       {
-        "symbol": "LEO",
-        "performance": "45.83%"
+        "symbol": "VVV",
+        "performance": "53.90%"
       },
       {
         "symbol": "U",
-        "performance": "44.32%"
+        "performance": "45.46%"
       },
       {
-        "symbol": "PEPE",
-        "performance": "42.97%"
+        "symbol": "LEO",
+        "performance": "43.43%"
       },
       {
         "symbol": "ALGO",
-        "performance": "36.24%"
+        "performance": "40.92%"
+      },
+      {
+        "symbol": "PEPE",
+        "performance": "38.11%"
       },
       {
         "symbol": "XAUt",
-        "performance": "32.67%"
+        "performance": "33.73%"
       },
       {
         "symbol": "PAXG",
-        "performance": "32.64%"
-      },
-      {
-        "symbol": "HYPE",
-        "performance": "29.46%"
+        "performance": "33.57%"
       },
       {
         "symbol": "TRX",
-        "performance": "28.71%"
+        "performance": "30.15%"
+      },
+      {
+        "symbol": "HYPE",
+        "performance": "25.94%"
       }
     ]
   },
-  "marketpulseCrypto": "5",
-  "lastUpdated": "2026-12-17T07:08:02.142Z"
+  "marketpulseCrypto": "6",
+  "lastUpdated": "2026-12-18T08:29:38.341Z"
 }
