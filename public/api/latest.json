@@ -8,22 +8,22 @@
       "rawDecision": "Güçlü Sat"
     },
     "mid": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_BUY",
+      "rawDecision": "Güçlü Al"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "27"
+    "speedometer": "24"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "SELL",
-      "rawDecision": "Sat"
+      "decision": "STRONG_SELL",
+      "rawDecision": "Güçlü Sat"
     },
     "mid": {
       "decision": "UNKNOWN",
@@ -33,53 +33,53 @@
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "26"
+    "speedometer": "27"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "60.88%"
+        "performance": "58.65%"
       },
       {
         "symbol": "VVV",
-        "performance": "53.90%"
+        "performance": "54.65%"
       },
       {
         "symbol": "U",
-        "performance": "45.46%"
+        "performance": "42.81%"
       },
       {
         "symbol": "LEO",
-        "performance": "43.43%"
-      },
-      {
-        "symbol": "ALGO",
-        "performance": "40.92%"
+        "performance": "41.97%"
       },
       {
         "symbol": "PEPE",
-        "performance": "38.11%"
+        "performance": "36.26%"
+      },
+      {
+        "symbol": "ALGO",
+        "performance": "35.71%"
       },
       {
         "symbol": "XAUt",
-        "performance": "33.73%"
+        "performance": "31.14%"
       },
       {
         "symbol": "PAXG",
-        "performance": "33.57%"
+        "performance": "30.80%"
       },
       {
         "symbol": "TRX",
-        "performance": "30.15%"
+        "performance": "28.27%"
       },
       {
         "symbol": "HYPE",
-        "performance": "25.94%"
+        "performance": "24.94%"
       }
     ]
   },
   "marketpulseCrypto": "6",
-  "lastUpdated": "2026-12-18T08:29:38.341Z"
+  "lastUpdated": "2026-12-19T08:19:52.941Z"
 }
