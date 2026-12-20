@@ -4,18 +4,18 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "STRONG_SELL",
-      "rawDecision": "Güçlü Sat"
+      "decision": "SELL",
+      "rawDecision": "Sat"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "UNKNOWN",
+      "rawDecision": "İşlem yok"
     },
     "long": {
       "decision": "BUY",
       "rawDecision": "buy"
     },
-    "speedometer": "24"
+    "speedometer": "27"
   },
   "eth": {
     "name": "ETH",
@@ -30,56 +30,56 @@
       "rawDecision": "İşlem yok"
     },
     "long": {
-      "decision": "BUY",
-      "rawDecision": "buy"
+      "decision": "HOLD",
+      "rawDecision": "Hold"
     },
-    "speedometer": "27"
+    "speedometer": "36"
   },
   "topAltcoinPerformance": {
     "period": "60",
     "data": [
       {
         "symbol": "JST",
-        "performance": "58.65%"
+        "performance": "58.51%"
       },
       {
         "symbol": "VVV",
-        "performance": "54.65%"
+        "performance": "52.81%"
       },
       {
         "symbol": "U",
-        "performance": "42.81%"
+        "performance": "45.18%"
       },
       {
         "symbol": "LEO",
-        "performance": "41.97%"
-      },
-      {
-        "symbol": "PEPE",
-        "performance": "36.26%"
+        "performance": "43.39%"
       },
       {
         "symbol": "ALGO",
-        "performance": "35.71%"
+        "performance": "37.33%"
+      },
+      {
+        "symbol": "PEPE",
+        "performance": "33.73%"
       },
       {
         "symbol": "XAUt",
-        "performance": "31.14%"
+        "performance": "33.06%"
       },
       {
         "symbol": "PAXG",
-        "performance": "30.80%"
+        "performance": "32.79%"
       },
       {
         "symbol": "TRX",
-        "performance": "28.27%"
+        "performance": "30.51%"
       },
       {
         "symbol": "HYPE",
-        "performance": "24.94%"
+        "performance": "26.21%"
       }
     ]
   },
-  "marketpulseCrypto": "6",
-  "lastUpdated": "2026-12-19T08:19:52.941Z"
+  "marketpulseCrypto": "7",
+  "lastUpdated": "2026-12-20T07:35:39.746Z"
 }
