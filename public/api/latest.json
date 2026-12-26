@@ -4,36 +4,36 @@
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_SELL",
+      "rawDecision": "Güçlü Sat"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "HOLD",
+      "rawDecision": "HOLD"
     },
     "long": {
-      "decision": "BUY",
-      "rawDecision": "buy"
+      "decision": "HOLD",
+      "rawDecision": "HOLD"
     },
-    "speedometer": "17"
+    "speedometer": "22"
   },
   "eth": {
     "name": "ETH",
     "today": "0",
     "maxPain": "0",
     "short": {
-      "decision": "UNKNOWN",
-      "rawDecision": "İşlem yok"
+      "decision": "STRONG_SELL",
+      "rawDecision": "Güçlü Sat"
     },
     "mid": {
-      "decision": "STRONG_BUY",
-      "rawDecision": "Güçlü Al"
+      "decision": "HOLD",
+      "rawDecision": "Bekle"
     },
     "long": {
       "decision": "HOLD",
-      "rawDecision": "Hold"
+      "rawDecision": "HOLD"
     },
-    "speedometer": "34"
+    "speedometer": "47"
   },
   "topAltcoinPerformance": {
     "period": "60",
@@ -81,5 +81,5 @@
     ]
   },
   "marketpulseCrypto": "7",
-  "lastUpdated": "2026-12-25T07:51:40.426Z"
+  "lastUpdated": "2026-12-26T07:51:40.426Z"
 }
