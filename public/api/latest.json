@@ -15,7 +15,7 @@
       "decision": "HOLD",
       "rawDecision": "HOLD"
     },
-    "speedometer": "22"
+    "speedometer": "33"
   },
   "eth": {
     "name": "ETH",
@@ -33,7 +33,7 @@
       "decision": "HOLD",
       "rawDecision": "HOLD"
     },
-    "speedometer": "47"
+    "speedometer": "54"
   },
   "topAltcoinPerformance": {
     "period": "60",
@@ -80,6 +80,6 @@
       }
     ]
   },
-  "marketpulseCrypto": "6",
-  "lastUpdated": "2026-12-30T07:51:40.426Z"
+  "marketpulseCrypto": "7",
+  "lastUpdated": "2026-12-31T07:51:40.426Z"
 }
