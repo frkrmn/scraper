@@ -15,7 +15,7 @@
       "decision": "HOLD",
       "rawDecision": "HOLD"
     },
-    "speedometer": "33"
+    "speedometer": "34"
   },
   "eth": {
     "name": "ETH",
@@ -80,6 +80,6 @@
       }
     ]
   },
-  "marketpulseCrypto": "7",
-  "lastUpdated": "2026-12-31T07:51:40.426Z"
+  "marketpulseCrypto": "6",
+  "lastUpdated": "2027-01-01T07:51:40.426Z"
 }
